@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these certificates or verification scripts, please cite this dataset."
+title: "Certified Two-Sided Bounds for Erdos's Minimum Overlap Problem (Erdos Problem #36)"
+authors:
+  - family-names: "Joseph"
+    given-names: "Shaji Raj"
+date-released: "2026-12-25"
+version: "1.0.0"
+license: "MIT"
+keywords:
+  - Erdos Minimum Overlap Problem
+  - Erdos Problem 36
+  - Computer-Assisted Proof
+  - Interval Arithmetic

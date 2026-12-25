@@ -2,6 +2,9 @@
 
 **Author:** Shaji Raj Joseph  
 **Date:** December 25, 2026  
+**ORCID:** [0009-0009-4331-0790](https://orcid.org/0009-0009-4331-0790)  
+**Preprint PDF (Zenodo DOI):** [10.5281/zenodo.25639586](https://doi.org/10.5281/zenodo.25639586) | [Direct PDF in Repo](./Erdos36_Preprint_Shaji_Raj_Joseph.pdf)  
+**Verified Dataset & Certificates (Zenodo DOI):** [10.5281/zenodo.25631894](https://doi.org/10.5281/zenodo.25631894)
 **Problem:** Erdős's Minimum Overlap Problem (1955), continuous formulation ($C_{1b}$)
 
 ## Overview
